@@ -1,5 +1,7 @@
-# 👋 Hi there, I'm Swapon Saha 
+# 👋 Hi there, I'm Swapan Kumar Saha (Swapon Saha)
 ## 🚀 Full-Stack Software Engineer | AI & Backend Specialist
+
+I'm **Swapan Kumar Saha**, also written **Swapon Saha** (স্বপন সাহা), a full stack engineer in Dhaka, Bangladesh. I built [mobilebuzzbd.com](https://mobilebuzzbd.com), frontend and backend. Portfolio: [swapan-saha.vercel.app](https://swapan-saha.vercel.app/)
 
 A highly motivated **Software Engineer** specializing in the **MERN & PERN stack**. I am passionate about building scalable web applications, optimizing backends with **Redis** and **Prisma**, and integrating **AI** to solve complex problems.
 
@@ -22,7 +24,7 @@ A highly motivated **Software Engineer** specializing in the **MERN & PERN stack
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields. ://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
 </p>
