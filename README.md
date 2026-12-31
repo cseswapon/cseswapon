@@ -1,7 +1,7 @@
 # 👋 Hi there, I'm Swapan Kumar Saha (Swapon Saha)
 ## 🚀 Full-Stack Software Engineer | AI & Backend Specialist
 
-I'm **Swapan Kumar Saha**, also written **Swapon Saha** (স্বপন সাহা), a full stack engineer in Dhaka, Bangladesh. I built [mobilebuzzbd.com](https://mobilebuzzbd.com), frontend and backend. Portfolio: [swapan-saha.vercel.app](https://swapan-saha.vercel.app/)
+I'm **Swapan Kumar Saha**, also written **Swapon Saha**, a full stack engineer in Dhaka, Bangladesh. I built [mobilebuzzbd.com](https://mobilebuzzbd.com), frontend and backend. Portfolio: [swapan-saha.vercel.app](https://swapan-saha.vercel.app/)
 
 A highly motivated **Software Engineer** specializing in the **MERN & PERN stack**. I am passionate about building scalable web applications, optimizing backends with **Redis** and **Prisma**, and integrating **AI** to solve complex problems.
 
